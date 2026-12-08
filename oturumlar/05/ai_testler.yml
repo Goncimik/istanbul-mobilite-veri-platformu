@@ -1,0 +1,23 @@
+# Blok 3 AI gösterimi: AI asistanının yazdığı trafik_api testleri (YAML) bu satırların altına yapıştırılır.
+# Test: bash oturumlar/05/b3_ai_testi.sh
+version: 2
+
+models:
+  - name: trafik_api
+    columns:
+      - name: DATE_TIME
+        data_tests:
+          - not_null
+
+      - name: GEOHASH
+        data_tests:
+          - not_null
+          - unique
+
+      - name: AVERAGE_SPEED
+        data_tests:
+          - not_null
+
+      - name: NUMBER_OF_VEHICLES
+        data_tests:
+          - not_null
