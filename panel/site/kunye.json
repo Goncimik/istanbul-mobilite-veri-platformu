@@ -1,8 +1,8 @@
 {
-  "ad": "Goncimik",
-  "unvan": "",
-  "linkedin": "",
+  "ad": "Hafize Gonca Cömert",
+  "unvan": "Doktora Araştırmacısı | Sayısal Yöntemler, Veri Bilimi ve Yapay Zekâ",
+  "linkedin": "https://www.linkedin.com/in/hafizegoncacomert/",
   "github": "https://github.com/Goncimik/istanbul-mobilite-veri-platformu",
-  "hata": "",
-  "karar": ""
+  "hata": "Veri akışında API'nin bir sayfayı üç denemede de sağlayamaması nedeniyle süreç kesintiye uğradı. Telegram uyarı sistemini devreye alarak sorunu tespit ettim ve başarılı görevleri tekrarlamadan yalnızca başarısız görevleri yeniden çalıştırarak veri bütünlüğünü korudum.",
+  "karar": "Marmaray'ın Avrupa ve Anadolu yakalarındaki istasyonlarını karşılaştırırken istasyon sayılarının farklı olması nedeniyle toplam geçiş sayısı yerine istasyon başına günlük ortalamayı esas aldım. Bu metodolojik tercihle daha karşılaştırılabilir bir ölçüm elde ettim ve Avrupa yakasında istasyon başına geçiş yoğunluğunun yüzde 33,6 daha yüksek olduğunu ortaya koydum."
 }
