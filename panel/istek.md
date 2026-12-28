@@ -2,8 +2,8 @@
 
 ## Bulgum
 
-① Panelde baktığım sayfanın adresi:
-② Orada gördüğüm şey:
+① Panelde baktığım sayfanın adresi: kesfet.html#hat-MARMARAY
+② Orada gördüğüm şey: Anadolu yakasında toplam geçiş daha yüksek olmasına rağmen Avrupa yakasında istasyon başına günlük ortalama geçiş yaklaşık yüzde 33,6 daha fazladır.
 ③ Nedeni (tahminse "tahmin" yazdım, doğruladıysam kaynağını yazdım):
 
 Adresin sonu neye baktığımı söyler: #hat-M2 M2 hattı, #hat-M2:Taksim M2'nin Taksim istasyonu, #kopru-1 köprüler listesindeki ilk köprü. Adresteki %C5%9F gibi parçalar kodlanmış Türkçe harflerdir.
