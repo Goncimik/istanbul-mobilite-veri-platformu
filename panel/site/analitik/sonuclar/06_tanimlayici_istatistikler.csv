@@ -1,0 +1,9 @@
+﻿veri_seti,degisken,n,ortalama,standart_sapma,minimum,q1,medyan,q3,maksimum
+hatlar,yolculuk,909,709428.9868,3771393.8307,1,41736.0,140058.0,489196.0,61974562
+hatlarin_gunluk_yolculugu,yolculuk,73852,8731.9362,44493.8282,1,641.0,1999.5,5984.0,850197
+hatlarin_saatlik_yolculugu,yolculuk,1202192,536.4126,2838.8101,1,40.0,122.0,356.0,94091
+istasyonlarin_saatlik_yolculugu,yolculuk,475806,583.214,885.1405,1,100.0,305.0,711.0,13843
+koprulerin_saatlik_trafigi,arac,40083,144.1621,82.8532,1.0,84.7,132.7,186.3,725.8
+koprulerin_saatlik_trafigi,hiz,40083,49.029,23.7446,13.3,32.0,40.8,56.7,124.0
+trafik_haritasi_noktalari,arac,117708,96.9754,124.5123,1,18.0,52.0,125.0,1504
+trafik_haritasi_noktalari,hiz,117708,57.0508,25.3494,1,34.0,56.0,81.0,167

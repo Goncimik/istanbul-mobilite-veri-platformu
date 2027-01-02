@@ -130,7 +130,7 @@ analiz("15_ozel_gun_analizi.csv", """
         FROM hatlarin_gunluk_yolculugu
         GROUP BY gun
     )
-    SELECT coalesce(t.ozel_gun, 'Olagan') AS donem,
+    SELECT coalesce(t.ozel_gun, 'Olağan') AS donem,
            t.gun_turu,
            count(*) AS gun_sayisi,
            round(avg(g.y), 2) AS gunluk_ortalama,
