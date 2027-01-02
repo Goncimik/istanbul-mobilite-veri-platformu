@@ -68,7 +68,7 @@ function sabitSecimler() {
   if (document.querySelector(".v3")) {
     secimKutusuKur("model", "Model seçimi");
     secimKutusuKur("kopru", "Köprü seçimi");
-    secimKutusuKur("seviye", "Anomali seviyesi");
+    secimKutusuKur("seviye", "Tablo için anomali seviyesi");
   }
 }
 

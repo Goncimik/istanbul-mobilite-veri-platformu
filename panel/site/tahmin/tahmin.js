@@ -356,8 +356,25 @@ function guncelle() {
   modelGoster();
   shapGoster();
 
-  if(!aralikGecerli()) {
-    $("durum").textContent="Geçerli bir tarih aralığı seçin.";
+  const gecerli = Boolean(aralikGecerli());
+
+  ["tahmin-grafik", "hata-grafik",
+   "esik-grafik", "anomali-grafik"].forEach(id=>{
+    $(id).parentElement.hidden = !gecerli;
+  });
+
+  $("anomali-adet").hidden = !gecerli;
+  $("anomali-tablo").closest(".tablo-kap").hidden = !gecerli;
+
+  ["bas", "son"].forEach(id=>{
+    $(id).setAttribute("aria-invalid", String(!gecerli));
+  });
+
+  if(!gecerli) {
+    const mesaj = "Geçerli bir tarih aralığı seçin (Kasım–Aralık 2024).";
+    $("durum").textContent = mesaj;
+    $("tahmin-bilgi").textContent = mesaj;
+    $("anomali-bilgi").textContent = mesaj;
     return;
   }
 

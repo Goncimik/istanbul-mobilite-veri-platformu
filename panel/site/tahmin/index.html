@@ -37,7 +37,7 @@
 <div class="metrikler">
 <div><strong>39.893</strong>Modelleme gözlemi</div>
 <div><strong>8</strong>Model</div>
-<div><strong>150</strong>Model eğitimi</div>
+<div><strong>150</strong>Optimizasyon eğitimi</div>
 <div><strong id="ana-mae">—</strong>LightGBM MAE</div>
 <div><strong id="ana-r2">—</strong>LightGBM R²</div>
 <div><strong id="iyilesme">—</strong>Referansa göre iyileşme</div>
@@ -83,7 +83,7 @@
 <label>Başlangıç<input type="date" id="bas" value="2024-11-01" min="2024-11-01" max="2024-12-31"></label>
 <label>Bitiş<input type="date" id="son" value="2024-11-07" min="2024-11-01" max="2024-12-31"></label>
 </div>
-<p class="bilgi" id="tahmin-bilgi"></p>
+<p class="bilgi" id="tahmin-bilgi" role="status"></p>
 <div class="cizim"><canvas id="tahmin-grafik"></canvas></div>
 <h3>Tahmin hataları</h3>
 <p class="kucuk">Tahmin hatası = Gerçek hız − Tahmin edilen hız (km/sa).</p>
@@ -100,7 +100,7 @@
 <p id="shap-kopru-ad"></p>
 <div class="cizim"><canvas id="shap-kopru"></canvas></div></div>
 </div>
-<h3>Tekil tahmin açıklaması</h3>
+<h3>Tekil tahmin açıklaması — sabit test örneği</h3>
 <p id="shap-tekil-bilgi"></p>
 <div class="cizim"><canvas id="shap-local"></canvas></div>
 <p class="kucuk">SHAP katkıları nedensel etki değildir.</p>

@@ -136,6 +136,11 @@ function hatGoster() {
     .sort((a,b)=>n(b.toplam_yolculuk)-n(a.toplam_yolculuk))
     .slice(0,10).sort((a,b)=>pay(b)-pay(a));
 
+  if(r && !top.some(x=>x.value===r.value)) {
+    $("hat-bilgi").textContent +=
+      " | Seçilen hat, en çok yolculuk yapılan 10 hat arasında değildir.";
+  }
+
   cubuk("hat-grafik",
     top.map(x=>x.hat),
     top.map(pay),
@@ -154,6 +159,14 @@ function istasyonGoster() {
 
   const top=ISTASYONLAR.filter(x=>n(x.gozlenen_gun)===91)
     .sort((a,b)=>n(b.cv_yuzde)-n(a.cv_yuzde)).slice(0,10);
+
+  if(n(r.gozlenen_gun)!==91) {
+    $("istasyon-bilgi").textContent +=
+      " | Tam 91 gün gözlenmediği için karşılaştırma grafiğinde yer almıyor.";
+  } else if(!top.some(x=>x.value===r.value)) {
+    $("istasyon-bilgi").textContent +=
+      " | En değişken 10 istasyon arasında değildir.";
+  }
 
   cubuk("istasyon-grafik",
     top.map(x=>`${x.hat} - ${x.istasyon}`),
