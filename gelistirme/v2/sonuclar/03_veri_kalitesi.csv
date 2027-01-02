@@ -1,0 +1,27 @@
+﻿veri_seti,kontrol,sorun_sayisi,durum
+hatlar,Tekrarlanan tam satir,0,GECTI
+hatlar,Tekrarlanan anahtar,0,GECTI
+hatlar,Negatif yolculuk,0,GECTI
+hatlarin_gunluk_yolculugu,Tekrarlanan tam satir,0,GECTI
+hatlarin_gunluk_yolculugu,Tekrarlanan anahtar,0,GECTI
+hatlarin_gunluk_yolculugu,Negatif yolculuk,0,GECTI
+hatlarin_saatlik_yolculugu,Tekrarlanan tam satir,0,GECTI
+hatlarin_saatlik_yolculugu,Tekrarlanan anahtar,0,GECTI
+hatlarin_saatlik_yolculugu,Gecersiz saat,0,GECTI
+hatlarin_saatlik_yolculugu,Negatif yolculuk,0,GECTI
+istasyonlarin_saatlik_yolculugu,Tekrarlanan tam satir,0,GECTI
+istasyonlarin_saatlik_yolculugu,Tekrarlanan anahtar,0,GECTI
+istasyonlarin_saatlik_yolculugu,Gecersiz saat,0,GECTI
+istasyonlarin_saatlik_yolculugu,Negatif yolculuk,0,GECTI
+koprulerin_saatlik_trafigi,Tekrarlanan tam satir,0,GECTI
+koprulerin_saatlik_trafigi,Tekrarlanan anahtar,0,GECTI
+koprulerin_saatlik_trafigi,Gecersiz saat,0,GECTI
+koprulerin_saatlik_trafigi,Negatif arac,0,GECTI
+koprulerin_saatlik_trafigi,Negatif hiz,0,GECTI
+trafik_haritasi_noktalari,Tekrarlanan tam satir,0,GECTI
+trafik_haritasi_noktalari,Tekrarlanan anahtar,0,GECTI
+trafik_haritasi_noktalari,Gecersiz saat,0,GECTI
+trafik_haritasi_noktalari,Negatif arac,0,GECTI
+trafik_haritasi_noktalari,Negatif hiz,0,GECTI
+takvim,Tekrarlanan tam satir,0,GECTI
+takvim,Tekrarlanan anahtar,0,GECTI
