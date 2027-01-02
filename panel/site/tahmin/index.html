@@ -3,21 +3,25 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Tahminleme | İstanbul Mobilite Veri Platformu</title>
+<title>Tahmin | İstanbul Mobilite Veri Platformu</title>
 <link rel="icon" href="../simge.svg">
 <link rel="stylesheet" href="../site.css">
 <link rel="stylesheet" href="tahmin.css">
 <script src="../chart.umd.js" defer></script>
 <script src="tahmin.js" defer></script>
+<link rel="stylesheet" href="../secimler.css">
+<script src="../secimler.js" defer></script>
 </head>
 <body>
 <header class="ust">
 <div class="kap">
 <a class="ad" href="../index.html"><i></i> İstanbul Mobilite Veri Platformu</a>
-<nav>
-<a href="../index.html">Platform</a>
-<a href="../analitik/index.html">İleri analitik</a>
-<a href="index.html" aria-current="page">Tahminleme</a>
+<nav aria-label="Sayfalar">
+<a href="../kesfet.html">Keşfet</a>
+<a href="../veri.html">Veri</a>
+<a href="../nasil.html">Nasıl Yapıldı</a>
+<a href="../analitik/index.html">Analitik</a>
+<a href="../tahmin/index.html" aria-current="page">Tahmin</a>
 </nav>
 </div>
 </header>
@@ -27,6 +31,7 @@
 <h1>Bir saat ileri trafik tahmini</h1>
 <p class="giris">İstanbul'un beş köprüsünde makine öğrenmesi, açıklanabilir yapay zekâ ve trafik sapmalarının incelenmesi.</p>
 <p class="kucuk">Araştırmacı: Hafize Gonca Cömert · 2024</p>
+<p class="kucuk">Kaynak: İBB Açık Veri Portalı · 2024.</p>
 <p class="bilgi">Kasım–Aralık 2024 tarihsel test sonuçları. Gerçek zamanlı tahmin değildir.</p>
 
 <div class="metrikler">
@@ -43,13 +48,14 @@
 <a href="#tahminler">Tahminler</a>
 <a href="#shap">SHAP</a>
 <a href="#anomaliler">Anomaliler</a>
-<a href="#veriler">Veriler</a>
+
 </nav>
 <p id="durum" role="status">Veriler yükleniyor...</p>
 </section>
 
 <div id="icerik" hidden>
-<section id="modeller">
+<div class="hat">
+<section class="bolum" id="modeller">
 <h2>Model performansı</h2>
 <div class="filtreler">
 <label>Model seçimi<select id="model"></select></label>
@@ -71,7 +77,7 @@
 </div>
 </section>
 
-<section id="tahminler">
+<section class="bolum" id="tahminler">
 <h2>Gerçek ve tahmin edilen hız</h2>
 <div class="filtreler">
 <label>Başlangıç<input type="date" id="bas" value="2024-11-01" min="2024-11-01" max="2024-12-31"></label>
@@ -84,7 +90,7 @@
 <div class="cizim"><canvas id="hata-grafik"></canvas></div>
 </section>
 
-<section id="shap">
+<section class="bolum" id="shap">
 <h2>Açıklanabilir yapay zekâ — SHAP</h2>
 <p>LightGBM modelinin 6.210 test gözlemi üzerindeki açıklamaları.</p>
 <div class="iki">
@@ -100,7 +106,7 @@
 <p class="kucuk">SHAP katkıları nedensel etki değildir.</p>
 </section>
 
-<section id="anomaliler">
+<section class="bolum" id="anomaliler">
 <h2>Olağan dışı trafik sapmaları</h2>
 <p>LightGBM tahmin hatalarına dayalı anomali analizi.</p>
 <p class="bilgi" id="anomali-bilgi"></p>
@@ -122,19 +128,16 @@
 </div>
 <p class="kucuk">Anomaliler doğrulanmış trafik kazaları veya arızalar değildir.</p>
 </section>
+</div>
 
-<section id="veriler">
-<h2>Araştırma verileri ve yöntem</h2>
-<p>İBB Açık Veri Portalı, 2024. Beş zamansal doğrulama katı, SEED 42, eğitimden öğrenilen ön işleme ve bağımsız nihai test.</p>
-<p>Eksik hedefler doldurulmamıştır. Farklı yıllara genellenebilirlik kanıtlanmamıştır.</p>
-<ul id="dosyalar"></ul>
-</section>
+
 </div>
 </main>
 
+
 <footer class="alt"><div class="kap">
-<p>İstanbul Mobilite Veri Platformu · Hafize Gonca Cömert</p>
-<p>Makine Öğrenmesi V3</p>
+<p>İstanbul Mobilite Veri Platformu</p>
 </div></footer>
+
 </body>
 </html>

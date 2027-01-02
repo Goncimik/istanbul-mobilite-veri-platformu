@@ -34,7 +34,7 @@ const github = (() => {    // GitHub Pages adresinden depo adresi: ad.github.io/
 
 function cerceve() {
   const acik = (location.pathname.split("/").pop() || "index").replace(".html", "");
-  const sayfalar = [["kesfet.html", "Keşfet"], ["veri.html", "Veri"], ["nasil.html", "Nasıl Yapıldı"]];
+  const sayfalar = [["kesfet.html", "Keşfet"], ["veri.html", "Veri"], ["nasil.html", "Nasıl Yapıldı"], ["analitik/index.html", "Analitik"], ["tahmin/index.html", "Tahmin"]];
   document.body.prepend(el("header", { className: "ust" }, el("div", { className: "kap" },
     el("a", { className: "ad", href: "index.html" }, el("i", { ariaHidden: "true" }), "İstanbul Mobilite Veri Platformu"),
     el("nav", { ariaLabel: "Sayfalar" }, sayfalar.map(([adres, ad]) => {

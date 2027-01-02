@@ -4,7 +4,6 @@ const R = {
   mavi:"#1f62d8",
   lacivert:"#161c4e",
   turuncu:"#ee5a24",
-  turkuaz:"#0b8f86",
   gri:"#a3a9ba",
   cizgi:"#ebe8df"
 };
@@ -108,7 +107,7 @@ function modelGoster() {
     "model-grafik",
     D.performans.map(r=>ad(r.model)),
     D.performans.map(r=>r.mae),
-    D.performans.map(r=>r.model===m?R.mavi:R.gri)
+    D.performans.map(r=>r.model===m?R.mavi:"#9dbdf3")
   );
 
   const kp=D.kopru_performansi.filter(
@@ -119,7 +118,7 @@ function modelGoster() {
     "kopru-grafik",
     kp.map(r=>r.kopru),
     kp.map(r=>r.mae),
-    kp.map(r=>r.kopru===k?R.mavi:R.gri)
+    kp.map(r=>r.kopru===k?R.mavi:"#9dbdf3")
   );
 
   const v=[...D.karsilastirma].sort(
@@ -132,7 +131,7 @@ function modelGoster() {
       {label:"Doğrulama MAE",
        data:v.map(r=>r.mae_ort),backgroundColor:R.mavi},
       {label:"Test MAE",
-       data:v.map(r=>r.mae),backgroundColor:R.turkuaz}
+       data:v.map(r=>r.mae),backgroundColor:R.turuncu}
     ]
   },{
     plugins:{legend:{display:true}},
@@ -394,15 +393,7 @@ async function baslat() {
 
     secenek("kopru",ks.map(k=>[k,k]),"Haliç Köprüsü");
 
-    D.dosyalar.forEach(d=>{
-      const li=document.createElement("li");
-      const a=document.createElement("a");
-      a.href="sonuclar/"+encodeURIComponent(d);
-      a.download=d;
-      a.textContent=d;
-      li.append(a);
-      $("dosyalar").append(li);
-    });
+
 
     ["model","kopru","bas","son","seviye"].forEach(id=>
       $(id).addEventListener("change",guncelle)

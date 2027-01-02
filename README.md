@@ -48,6 +48,54 @@ Veri akışında API'nin bir sayfayı üç denemede de sağlayamaması nedeniyle
 
 Marmaray'ın Avrupa ve Anadolu yakalarındaki istasyonlarını karşılaştırırken istasyon sayılarının farklı olması nedeniyle toplam geçiş sayısı yerine istasyon başına günlük ortalamayı esas aldım. Bu metodolojik tercihle daha karşılaştırılabilir bir ölçüm elde ettim ve Avrupa yakasında istasyon başına geçiş yoğunluğunun yüzde 33,6 daha yüksek olduğunu ortaya koydum.
 
+## Projenin Gelişimi
+
+Veri mühendisliği altyapısı üzerine ileri veri analitiği,
+makine öğrenmesi ve açıklanabilir yapay zekâ yöntemlerini
+ekleyerek platformu üç aşamada geliştirdim.
+
+### V2 — İleri Veri Analitiği
+
+İstanbul'un toplu ulaşım ve trafik verilerini karşılaştırmalı
+analizlerle inceledim. Köprülerin araç sayısı ve hız ilişkisini,
+hatların yoğun saatlere bağımlılığını, istasyonların yolculuk
+değişkenliğini ve özel günlerin ulaşım örüntülerini değerlendirdim.
+
+- 7 veri seti ve 1.910.916 kaynak veri satırı.
+- 26 başarılı veri kalitesi kontrolü.
+- 16 CSV sonuç tablosu ve 20 akademik grafik.
+- Etkileşimli analitik arayüzü.
+
+[V2 — İleri Veri Analitiği](gelistirme/v2/README.md)
+
+### V3 — Makine Öğrenmesi ve Açıklanabilir Yapay Zekâ
+
+İstanbul'un beş köprüsünde bir saat sonraki trafik hızını
+tahmin etmek için makine öğrenmesi modellerini geliştirdim.
+Zamansal doğrulama, model karşılaştırması, SHAP ve
+anomali tespiti yöntemlerini uyguladım.
+
+- 39.893 modelleme gözlemi ve 37 işlenmiş özellik.
+- 8 tahmin yöntemi ve 150 optimizasyon eğitimi.
+- 6.210 bağımsız nihai test gözlemi.
+- LightGBM: 1,799 km/sa MAE ve 0,9884 R².
+- 26 CSV sonuç tablosu ve 14 akademik grafik.
+- Etkileşimli tahmin arayüzü.
+
+[V3 — Makine Öğrenmesi, SHAP ve Anomali Tespiti](gelistirme/v3/README.md)
+
+### Sürümler
+
+| Sürüm | Kapsam | Arşiv etiketi |
+|---|---|---|
+| V1 | Veri mühendisliği ve veri platformu | `v1.0-bitirme` |
+| V2 | İleri veri analitiği | `v2.0-analitik` |
+| V3 | Makine öğrenmesi, SHAP ve anomali tespiti | `v3.0-tahmin` |
+
+Üç sürümün özgün araştırma çıktıları korunmuştur.
+Analitik ve tahmin bölümleri, V1'in veri altyapısı ve
+tasarım diliyle bütünleştirilmiştir.
+
 ## Nereden Başlanır
 
 | Dosya | İçerik |
