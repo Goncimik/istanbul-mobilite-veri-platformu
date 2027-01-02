@@ -1,0 +1,61 @@
+﻿kat,bolum,kopru,gozlem
+Kat_1,train,15 Temmuz Şehitler Köprüsü,3167
+Kat_1,train,Fatih Sultan Mehmet Köprüsü,3170
+Kat_1,train,Galata Köprüsü,3166
+Kat_1,train,Haliç Köprüsü,3168
+Kat_1,train,Yavuz Sultan Selim Köprüsü,3167
+Kat_1,validation,15 Temmuz Şehitler Köprüsü,646
+Kat_1,validation,Fatih Sultan Mehmet Köprüsü,646
+Kat_1,validation,Galata Köprüsü,646
+Kat_1,validation,Haliç Köprüsü,646
+Kat_1,validation,Yavuz Sultan Selim Köprüsü,646
+Kat_2,train,15 Temmuz Şehitler Köprüsü,3813
+Kat_2,train,Fatih Sultan Mehmet Köprüsü,3816
+Kat_2,train,Galata Köprüsü,3812
+Kat_2,train,Haliç Köprüsü,3814
+Kat_2,train,Yavuz Sultan Selim Köprüsü,3813
+Kat_2,validation,15 Temmuz Şehitler Köprüsü,744
+Kat_2,validation,Fatih Sultan Mehmet Köprüsü,744
+Kat_2,validation,Galata Köprüsü,744
+Kat_2,validation,Haliç Köprüsü,744
+Kat_2,validation,Yavuz Sultan Selim Köprüsü,744
+Kat_3,train,15 Temmuz Şehitler Köprüsü,4557
+Kat_3,train,Fatih Sultan Mehmet Köprüsü,4560
+Kat_3,train,Galata Köprüsü,4556
+Kat_3,train,Haliç Köprüsü,4558
+Kat_3,train,Yavuz Sultan Selim Köprüsü,4557
+Kat_3,validation,15 Temmuz Şehitler Köprüsü,717
+Kat_3,validation,Fatih Sultan Mehmet Köprüsü,717
+Kat_3,validation,Galata Köprüsü,717
+Kat_3,validation,Haliç Köprüsü,717
+Kat_3,validation,Yavuz Sultan Selim Köprüsü,717
+Kat_4,train,15 Temmuz Şehitler Köprüsü,5274
+Kat_4,train,Fatih Sultan Mehmet Köprüsü,5277
+Kat_4,train,Galata Köprüsü,5273
+Kat_4,train,Haliç Köprüsü,5275
+Kat_4,train,Yavuz Sultan Selim Köprüsü,5274
+Kat_4,validation,15 Temmuz Şehitler Köprüsü,720
+Kat_4,validation,Fatih Sultan Mehmet Köprüsü,720
+Kat_4,validation,Galata Köprüsü,720
+Kat_4,validation,Haliç Köprüsü,720
+Kat_4,validation,Yavuz Sultan Selim Köprüsü,720
+Kat_5,train,15 Temmuz Şehitler Köprüsü,5994
+Kat_5,train,Fatih Sultan Mehmet Köprüsü,5997
+Kat_5,train,Galata Köprüsü,5993
+Kat_5,train,Haliç Köprüsü,5995
+Kat_5,train,Yavuz Sultan Selim Köprüsü,5994
+Kat_5,validation,15 Temmuz Şehitler Köprüsü,742
+Kat_5,validation,Fatih Sultan Mehmet Köprüsü,742
+Kat_5,validation,Galata Köprüsü,742
+Kat_5,validation,Haliç Köprüsü,742
+Kat_5,validation,Yavuz Sultan Selim Köprüsü,742
+Nihai,train,15 Temmuz Şehitler Köprüsü,6736
+Nihai,train,Fatih Sultan Mehmet Köprüsü,6739
+Nihai,train,Galata Köprüsü,6735
+Nihai,train,Haliç Köprüsü,6737
+Nihai,train,Yavuz Sultan Selim Köprüsü,6736
+Nihai,test,15 Temmuz Şehitler Köprüsü,1242
+Nihai,test,Fatih Sultan Mehmet Köprüsü,1242
+Nihai,test,Galata Köprüsü,1242
+Nihai,test,Haliç Köprüsü,1242
+Nihai,test,Yavuz Sultan Selim Köprüsü,1242

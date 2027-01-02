@@ -1,0 +1,7 @@
+﻿kat,egitim_baslangic,egitim_bitis_haric,degerlendirme_baslangic,degerlendirme_bitis_haric,egitim_n,degerlendirme_n,degerlendirme_turu
+Kat_1,2024-01-01,2024-06-01,2024-06-01,2024-07-01,15838,3230,validation
+Kat_2,2024-01-01,2024-07-01,2024-07-01,2024-08-01,19068,3720,validation
+Kat_3,2024-01-01,2024-08-01,2024-08-01,2024-09-01,22788,3585,validation
+Kat_4,2024-01-01,2024-09-01,2024-09-01,2024-10-01,26373,3600,validation
+Kat_5,2024-01-01,2024-10-01,2024-10-01,2024-11-01,29973,3710,validation
+Nihai,2024-01-01,2024-11-01,2024-11-01,2025-01-01,33683,6210,test

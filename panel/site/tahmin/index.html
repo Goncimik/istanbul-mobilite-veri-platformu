@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tahminleme | İstanbul Mobilite Veri Platformu</title>
+<link rel="icon" href="../simge.svg">
+<link rel="stylesheet" href="../site.css">
+<link rel="stylesheet" href="tahmin.css">
+<script src="../chart.umd.js" defer></script>
+<script src="tahmin.js" defer></script>
+</head>
+<body>
+<header class="ust">
+<div class="kap">
+<a class="ad" href="../index.html"><i></i> İstanbul Mobilite Veri Platformu</a>
+<nav>
+<a href="../index.html">Platform</a>
+<a href="../analitik/index.html">İleri analitik</a>
+<a href="index.html" aria-current="page">Tahminleme</a>
+</nav>
+</div>
+</header>
+
+<main class="kap v3">
+<section>
+<h1>Bir saat ileri trafik tahmini</h1>
+<p class="giris">İstanbul'un beş köprüsünde makine öğrenmesi, açıklanabilir yapay zekâ ve trafik sapmalarının incelenmesi.</p>
+<p class="kucuk">Araştırmacı: Hafize Gonca Cömert · 2024</p>
+<p class="bilgi">Kasım–Aralık 2024 tarihsel test sonuçları. Gerçek zamanlı tahmin değildir.</p>
+
+<div class="metrikler">
+<div><strong>39.893</strong>Modelleme gözlemi</div>
+<div><strong>8</strong>Model</div>
+<div><strong>150</strong>Model eğitimi</div>
+<div><strong id="ana-mae">—</strong>LightGBM MAE</div>
+<div><strong id="ana-r2">—</strong>LightGBM R²</div>
+<div><strong id="iyilesme">—</strong>Referansa göre iyileşme</div>
+</div>
+
+<nav class="altmenu">
+<a href="#modeller">Modeller</a>
+<a href="#tahminler">Tahminler</a>
+<a href="#shap">SHAP</a>
+<a href="#anomaliler">Anomaliler</a>
+<a href="#veriler">Veriler</a>
+</nav>
+<p id="durum" role="status">Veriler yükleniyor...</p>
+</section>
+
+<div id="icerik" hidden>
+<section id="modeller">
+<h2>Model performansı</h2>
+<div class="filtreler">
+<label>Model seçimi<select id="model"></select></label>
+<label>Köprü seçimi<select id="kopru"></select></label>
+</div>
+<p class="bilgi" id="model-bilgi"></p>
+<div class="iki">
+<div><h3>Genel test performansı</h3>
+<div class="cizim"><canvas id="model-grafik"></canvas></div></div>
+<div><h3>Köprü performansı</h3>
+<div class="cizim"><canvas id="kopru-grafik"></canvas></div></div>
+</div>
+<h3>Doğrulama ve test MAE karşılaştırması</h3>
+<div class="cizim"><canvas id="validation-grafik"></canvas></div>
+<div class="tablo-kap">
+<table id="performans-tablo"><thead><tr>
+<th>Model</th><th>MAE</th><th>RMSE</th><th>R²</th><th>MedAE</th>
+</tr></thead><tbody></tbody></table>
+</div>
+</section>
+
+<section id="tahminler">
+<h2>Gerçek ve tahmin edilen hız</h2>
+<div class="filtreler">
+<label>Başlangıç<input type="date" id="bas" value="2024-11-01" min="2024-11-01" max="2024-12-31"></label>
+<label>Bitiş<input type="date" id="son" value="2024-11-07" min="2024-11-01" max="2024-12-31"></label>
+</div>
+<p class="bilgi" id="tahmin-bilgi"></p>
+<div class="cizim"><canvas id="tahmin-grafik"></canvas></div>
+<h3>Tahmin hataları</h3>
+<p class="kucuk">Tahmin hatası = Gerçek hız − Tahmin edilen hız (km/sa).</p>
+<div class="cizim"><canvas id="hata-grafik"></canvas></div>
+</section>
+
+<section id="shap">
+<h2>Açıklanabilir yapay zekâ — SHAP</h2>
+<p>LightGBM modelinin 6.210 test gözlemi üzerindeki açıklamaları.</p>
+<div class="iki">
+<div><h3>Genel değişken önemi</h3>
+<div class="cizim"><canvas id="shap-global"></canvas></div></div>
+<div><h3>Köprü bazında değişken önemi</h3>
+<p id="shap-kopru-ad"></p>
+<div class="cizim"><canvas id="shap-kopru"></canvas></div></div>
+</div>
+<h3>Tekil tahmin açıklaması</h3>
+<p id="shap-tekil-bilgi"></p>
+<div class="cizim"><canvas id="shap-local"></canvas></div>
+<p class="kucuk">SHAP katkıları nedensel etki değildir.</p>
+</section>
+
+<section id="anomaliler">
+<h2>Olağan dışı trafik sapmaları</h2>
+<p>LightGBM tahmin hatalarına dayalı anomali analizi.</p>
+<p class="bilgi" id="anomali-bilgi"></p>
+<div class="cizim"><canvas id="esik-grafik"></canvas></div>
+<h3>Günlük sapmalar</h3>
+<div class="cizim"><canvas id="anomali-grafik"></canvas></div>
+<label>Seviye
+<select id="seviye">
+<option value="tum">Tüm sapmalar</option>
+<option value="Uyarı">Uyarı</option>
+<option value="Kritik">Kritik</option>
+</select></label>
+<p id="anomali-adet"></p>
+<div class="tablo-kap">
+<table id="anomali-tablo"><thead><tr>
+<th>Tarih</th><th>Gerçek</th><th>Tahmin</th>
+<th>Hata</th><th>Seviye</th><th>Sapma yönü</th>
+</tr></thead><tbody></tbody></table>
+</div>
+<p class="kucuk">Anomaliler doğrulanmış trafik kazaları veya arızalar değildir.</p>
+</section>
+
+<section id="veriler">
+<h2>Araştırma verileri ve yöntem</h2>
+<p>İBB Açık Veri Portalı, 2024. Beş zamansal doğrulama katı, SEED 42, eğitimden öğrenilen ön işleme ve bağımsız nihai test.</p>
+<p>Eksik hedefler doldurulmamıştır. Farklı yıllara genellenebilirlik kanıtlanmamıştır.</p>
+<ul id="dosyalar"></ul>
+</section>
+</div>
+</main>
+
+<footer class="alt"><div class="kap">
+<p>İstanbul Mobilite Veri Platformu · Hafize Gonca Cömert</p>
+<p>Makine Öğrenmesi V3</p>
+</div></footer>
+</body>
+</html>

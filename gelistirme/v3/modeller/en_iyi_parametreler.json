@@ -1,0 +1,45 @@
+{
+  "B5_Ridge": {
+    "model": "B5_Ridge",
+    "aday": 3,
+    "parametreler": {
+      "alpha": 1
+    },
+    "mae_ort": 1.9045454485375788
+  },
+  "RandomForest": {
+    "model": "RandomForest",
+    "aday": 3,
+    "parametreler": {
+      "n_estimators": 100,
+      "min_samples_leaf": 3,
+      "max_features": 0.7,
+      "max_depth": 12
+    },
+    "mae_ort": 1.6817696015432702
+  },
+  "XGBoost": {
+    "model": "XGBoost",
+    "aday": 7,
+    "parametreler": {
+      "subsample": 0.8,
+      "n_estimators": 150,
+      "max_depth": 7,
+      "learning_rate": 0.06,
+      "colsample_bytree": 0.8
+    },
+    "mae_ort": 1.6735690116882325
+  },
+  "LightGBM": {
+    "model": "LightGBM",
+    "aday": 6,
+    "parametreler": {
+      "num_leaves": 63,
+      "n_estimators": 150,
+      "min_child_samples": 15,
+      "learning_rate": 0.06,
+      "colsample_bytree": 0.8
+    },
+    "mae_ort": 1.6702693101582837
+  }
+}
